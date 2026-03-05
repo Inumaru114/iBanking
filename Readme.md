@@ -1,5 +1,4 @@
-# Desenvolvendo o Dio Bank
-desenvolvido por [Nathally Souza](https://github.com/nathyts)
+# Desenvolvendo o iBanking
 
 #### Projeto desenvolvido com conceitos básicos de typescript
 
